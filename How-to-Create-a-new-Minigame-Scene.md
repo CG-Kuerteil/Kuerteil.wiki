@@ -1,9 +1,9 @@
 First of all, here are the three important Scene Indexes, which are fixed. Keep them in mind when switching scenes.
-0. Scene -> MainMenu
-1. Scene -> MainScene
-2. Scene -> Jump&Run
-3. Scene -> Kampf
-4. Scene -> Raetsel
+0. Index -> MainMenu
+1. Index -> MainScene
+2. Index -> Jump&Run
+3. Index -> Kampf
+4. Index -> Raetsel
 
 Each Minigame Scene has its own folder, you can find them right here: [Scenes](https://github.com/CG-Kuerteil/Kuerteil/tree/main/Assets/Scenes).
 
