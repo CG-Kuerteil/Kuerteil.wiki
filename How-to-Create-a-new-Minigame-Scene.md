@@ -20,7 +20,7 @@ The Player (Pref located [here](https://github.com/CG-Kuerteil/Kuerteil/blob/mai
 * `TakeDamage(float amount)` //taking damage from enemys (or fire)
 * `Revive()` //Set player Health to `_HP_Max`
 
-which you can use to interact with the players health. The [HEaltController](https://github.com/CG-Kuerteil/Kuerteil/blob/main/Assets/Scripts/PlayerHealthController.cs) contains the Health variable: `public float _HP = 100f;`.
+which you can use to interact with the players health. The [HEaltController](https://github.com/CG-Kuerteil/Kuerteil/blob/kampf-minispiel/Assets/ModularFirstPersonController/FirstPersonController/PlayerHealthController.cs) contains the Health variable: `public float _HP = 100f;`.
 
 ## Developing a Minispiel Scene
 Please keep in mind, that the GameOBject `GameControl` may only exist once and is only in each Minigame Scene for developing prupose. Later, when Minigame developing is over, there will be only one GameControl prefab, which will be spawned when entering Main Scene (index 1) the first time.
