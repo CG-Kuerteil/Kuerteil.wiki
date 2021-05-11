@@ -8,7 +8,7 @@ First of all, here are the three important Scene Indexes, which are fixed. Keep 
 Each Minigame Scene has its own folder, you can find them right here: [Scenes](https://github.com/CG-Kuerteil/Kuerteil/tree/main/Assets/Scenes).
 
 When entering a Minigame scene through a portal the Singleton: [GameControl](https://github.com/CG-Kuerteil/Kuerteil/blob/main/Assets/Prefabs/GameControl.prefab) spawnes a new Prefab which acts as a MiniGameControler for the individual Scene. The Prefabs for each Scenes are located in each Minigame Scene folder. The MinigameController has a script called MinigameController.cs attached, which stores local data that is only used in the minigame.
-The Script has a Method called: `MinigameWon()`, which is called when the Minigame is succesfully done. The funcion instantiates the _TeleporterPref Gameobject. This is the corresponding teleporter that teleports the player back to the main Scene (index 1.). The Location of every teleporter is here: [Teleporter](https://github.com/CG-Kuerteil/Kuerteil/tree/main/Assets/Prefabs/Portale).
+The Script has a Method called: `MinigameWon()`, which is called when the Minigame is succesfully done. The funcion instantiates the _TeleporterPref Gameobject. This is the corresponding teleporter that teleports the player back to the main Scene (index 1.). The Location of every teleporter is here: [Teleporter](https://github.com/CG-Kuerteil/Kuerteil/tree/kampf-minispiel/Assets/Prefabs/Portale).
 The Scritp also has a function called: `Died()`, which decrements the `_NumberOfTries `member of the GameControl instance.
 Once `_NumberOfTries` is below `0`, MinigameGameControl calls the public method `GameOver()` at GameControl. 
 
