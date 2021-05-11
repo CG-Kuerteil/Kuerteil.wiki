@@ -24,3 +24,4 @@ which you can use to interact with the players health. The [HEaltController](htt
 
 ## Developing a Minispiel Scene
 Please keep in mind, that the GameOBject `GameControl` may only exist once and is only in each Minigame Scene for developing prupose. Later, when Minigame developing is over, there will be only one GameControl prefab, which will be spawned when entering Main Scene (index 1) the first time.
+![Pseudo FlowChart](https://github.com/CG-Kuerteil/Kuerteil/blob/kampf-minispiel/Assets/Media/Download.png)
