@@ -16,5 +16,6 @@ The Player (Pref located [here](https://github.com/CG-Kuerteil/Kuerteil/blob/mai
 
 * `GetHealth(float amount)` //e.g. picking up Health drops
 * `TakeDamage(float amount)` //taking damage from enemys (or fire)
+* `Revive()` //Set player Health to `_HP_Max`
 
 which you can use interact with the players health. The [HEaltController](https://github.com/CG-Kuerteil/Kuerteil/blob/main/Assets/Scripts/PlayerHealthController.cs) contains the Health variable: `public float _HP = 100f;`.
